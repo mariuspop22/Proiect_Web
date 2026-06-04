@@ -1,0 +1,604 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+  }
+  .pozitionare{
+    width:85%;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    background-color: #000000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  }
+
+  .navbar-title {
+    font-size: 28px;
+    color:#9db8ff;
+  }
+
+  .navbar-menu {
+    display: flex;
+    gap: 30px;
+  }
+  .buton-navigare{
+    display:none;
+  }
+
+  .navbar-menu a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+
+  .navbar-menu a:hover {
+    color: #9db8ff;
+  }
+  
+
+.meniu_navigare{
+  display:flex;
+  justify-content: center;
+}
+.navbar-menu-and-button {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.conectare-button{
+  color:#9db8ff;
+  background-color:transparent;
+  padding:8px 16px;
+  border: 0px;
+  font-size: 13px;
+  border-radius: 8px;
+  border:2px solid #9db8ff;
+}
+.conectare-button:hover{
+  background-color: #9db8ff;
+  color:black;
+  transition: 1s;
+}
+@media (max-width: 576px) {
+  .navbar-title{
+    font-size:20px;
+  }
+  .buton-navigare {
+    display: block;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    z-index: 100;
+    font-size: 10px;
+  }
+  .bar {
+    width:30px;
+    height:3px;
+    margin:5px;
+    border:0px;
+    background-color: white;
+  }
+
+  .navbar-menu {
+    display: none; 
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+    top: 70px;
+    width: 100%;
+    background-color: #000;
+    padding: 20px;
+    gap: 20px;
+    z-index: 99;
+  }
+
+
+  .navbar-menu.active {
+    display: flex; 
+  }
+  .conectare-button{
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content h1 {
+    font-size: 1.6rem;
+    text-align: center;
+    padding: 0 1rem;
+    width: 100%;
+  }
+
+  .content {
+    padding: 3rem 0.5rem;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+ 
+.background-section {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  background-image: url('images/wallpaper_2.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3); 
+  z-index: 1;
+}
+
+
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 2;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  max-width: 80%; 
+  padding: 0 1rem; 
+}
+
+
+.start-button {
+  background-color: #9db8ff;
+  color: white;
+  padding: 15px 30px;
+  font-size: 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #3a6798;
+  transition: 1s;
+}
+
+
+@media (max-width: 768px) {
+  .background-section {
+      height: 500px; 
+  }
+
+  .content h1 {
+      font-size: 1.6rem; 
+      text-align: center;
+  }
+
+  .content {
+      padding: 2rem 1rem; 
+  }
+}
+
+@media (max-width: 576px) {
+  .background-section {
+      height: 400px; 
+  }
+
+  .content h1 {
+      font-size: 1.4rem; 
+  }
+
+  .start-button {
+      padding: 10px 20px; 
+      font-size: 10px;
+  }
+}
+  a{
+    text-decoration: none;
+  }
+
+
+.footer_content{
+  font-size: 10px;
+  
+}
+footer {
+  margin-top:50px;
+  margin-bottom:20px;
+  text-align: center;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #aaa;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.social {
+  margin-bottom: 10px;
+}
+
+.social a {
+  width: 5px;
+  margin: 0 10px;
+}
+
+
+
+footer p {
+  color: #777;
+}
+
+
+
+/*Sectiunea flme noi*/
+
+.Filme_noi_adaugate{
+  display:flex;
+  justify-content: center;
+  margin-top:60px;
+  margin-bottom: 60px;
+  width:100%;
+}
+
+.Filme_noi_adaugate h1{
+  font-size: 2rem;
+  
+  margin-bottom: 30px;
+}
+
+.vizioneaza_film_button {
+  padding:15px 40px;
+  background-color: #9db8ff;
+  display:block;
+  border-radius:5px;
+  text-align: center;
+  color:white;
+  
+
+}
+.vizioneaza_film_button:hover{
+   background-color:transparent;
+    color:white;
+}
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background-image: url('images/moartea_in_vacanta.webp');
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  overflow: hidden;
+  margin:0 10px; 
+}
+
+.overlay_2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); 
+  z-index: 1;
+  display:flex;
+  justify-content: center;
+  align-items:end;
+  
+}
+.vizionare_film_buton{
+  padding:10px 30px;
+  border:solid 3px white;
+  color:white;
+  border-radius:5px;
+  margin-bottom: 20px;
+  display:block;
+  width:160px;
+}
+.tip_film{
+  margin-left:10px;
+}
+.continut_2{
+  padding:10px 30px;
+}
+
+
+
+@media (max-width: 576px) {
+  .Filme_noi_adaugate h1 {
+    font-size:20px;
+  }
+  .wrapper {
+    height: 200px; 
+    background-size: cover;
+    background-position: center;
+  }
+
+  .overlay_2 {
+    
+    background-color: rgba(0, 0, 0, 0.6);
+    align-items: flex-end;
+  }
+
+  .continut_2 {
+    text-align: center;  
+  }
+
+  .numele_filmului {
+    font-size: 9px;
+    margin-bottom:0px;
+  }
+
+  .an_tip_film {
+    font-size: 9px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 5px;
+  }
+
+  .descriere_film {
+    font-size: 7px;
+    line-height: 1.4;
+    margin-bottom: 5px;
+  }
+
+  .vizionare_film_buton {
+    font-size: 9px;
+    padding: 8px 20px;
+    width: auto;
+  }
+  /*Footer
+  */
+  .footer-content .footer-links a {
+    font-size:6px;
+  }
+}
+
+/*
+Cele mai bune filme 
+*/
+
+@media (max-width: 768px) {
+  .cele_mai_bune_filme  h1{
+    font-size: 20px;
+  }
+  .content_filme_bune {
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .film_card {
+    width: 30px;       
+    height: 50px;      
+    border-radius: 6px;
+     
+  }
+
+  .film_card img {
+    border-radius: 6px;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 25px rgba(144, 161, 199, 0.5); 
+  }
+
+  .top-number {
+    font-size: 50px;           
+    bottom: -5px;
+    left: -5px;
+    text-shadow: 1px 1px 2px white;
+  }
+}
+
+.cele_mai_bune_filme{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.film_card {
+  position: relative;
+  width: 180px;
+  height:260px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.content_filme_bune {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+} 
+
+.top-number {
+  position: absolute;
+  bottom: -10px;    
+  left: -10px;      
+  color: black;
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 2px 2px 3px white; 
+}
+
+.film_card img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  height:100%;
+
+}
+
+@media (max-width: 768px) {
+  .content_filme_bune {
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .film_card {
+    width: 100px;
+    height: 140px;
+    border-radius: 8px;
+  }
+
+  .film_card img {
+    border-radius: 8px;
+    height: 100%;
+  }
+
+  .top-number {
+    font-size: 30px;
+    bottom: -5px;
+    left: -5px;
+    text-shadow: 1px 1px 2px white;
+  }
+
+  
+}
+
+/* form de inregistrare
+*/
+
+
+.form_de_inregistrare{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.content_form_de_inregistrare{
+  width:500px;
+}
+
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width:90%;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 12px 12px;
+  background-color:transparent;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  border:1px solid white;
+}
+
+.search-bar:hover {
+  box-shadow: 0 4px 12px rgba(123, 52, 52, 0.15);
+  width:100%;
+}
+
+.search-icon {
+  font-size: 24px;
+  color: #777;
+  margin-right: 10px;
+}
+
+.search-input-class {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 16px;
+  outline: none;
+  color: #ffffff;
+}
+
+
+.search-input-class::placeholder {
+  color: #ffffff;
+}
+/* Cauta filme*/
+#rezultate-filme {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.card-film {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:linear-gradient(rgba(85, 84, 84, 0.6),rgba(0, 0, 0, 0.5));
+  color: white;
+  border-radius: 25px;
+  padding: 15px 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.card-film:hover {
+  transform: translateX(5px);
+}
+
+.card-film .info {
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.card-film img {
+  width: 70px;
+  height: auto;
+  border-radius: 6px;
+  
+}
+.card-film h3 {
+  margin: 0 0 5px;
+}
+.card-film p {
+  font-size: 12px;
+  color: #ccc;
+  margin-bottom:0px;
+}
+
+.card-film a {
+
+  color: #2b4b9b;
+  text-decoration: none;
+  font-size:15px;
+}
+@media (max-width: 576px) {
+  .card-film {
+padding:10px 20px;
+  }
+.card-film p {
+  font-size:7px;
+
+}
+.card-film h3{
+  font-size:12px;
+}
+.card-film a{
+  font-size:9px;
+}
+.card-film img {
+  width:53px;
+
+}
+}
